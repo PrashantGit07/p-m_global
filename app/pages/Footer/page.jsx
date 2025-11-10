@@ -18,13 +18,12 @@ const Footer = () => {
     const currentYear = new Date().getFullYear();
     const router = useRouter();
 
+    // ✅ Removed Blogs and Certifications, and added routes
     const quickLinks = [
-        { name: "Home" },
-        { name: "About Us" },
-        { name: "Services" },
-        { name: "Certifications" },
-        { name: "Blogs" },
-        { name: "Contact Us" },
+        { name: "Home", path: "/pages/Home" },
+        { name: "About Us", path: "/pages/AboutUs" },
+        { name: "Services", path: "/pages/Services" },
+        { name: "Contact Us", path: "/pages/Contact" },
     ];
 
     const services = [
@@ -97,7 +96,10 @@ const Footer = () => {
                                     whileHover={{ x: 5 }}
                                     transition={{ duration: 0.2 }}
                                 >
-                                    <p className="text-gray-400 hover:text-emerald-400 transition-colors duration-300 flex items-center gap-2 group cursor-pointer">
+                                    <p
+                                        className="text-gray-400 hover:text-emerald-400 transition-colors duration-300 flex items-center gap-2 group cursor-pointer"
+                                        onClick={() => router.push(link.path)}
+                                    >
                                         <FaArrowRight className="text-xs group-hover:text-emerald-400" />
                                         {link.name}
                                     </p>
