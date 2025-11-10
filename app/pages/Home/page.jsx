@@ -4,7 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { FaChartLine, FaHandshake, FaLightbulb, FaArrowRight, FaMicrochip, FaWarehouse } from 'react-icons/fa';
 import Navbar from "@/app/pages/navbar/page";
-import Footer from "@/app/pages/footer/page";
+import Footer from "@/app/pages/Footer/page";
 import { useRouter } from 'next/navigation';
 
 const HomePage = () => {
